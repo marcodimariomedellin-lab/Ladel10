@@ -353,7 +353,7 @@
     /* ══ BEBIDAS ══ */
     .bebidas-list {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      grid-template-columns: repeat(4, minmax(180px, 1fr));
       gap: 1px; background: var(--midgray); border: 1px solid var(--midgray);
     }
 
@@ -619,10 +619,12 @@
   <div class="hero-stripe"></div>
   <div class="hero-bg"></div>
   <div class="hero-overlay"></div>
-  <div class="hero-content">
-    <img class="hero-logo" src="https://res.cloudinary.com/dwamsxsqw/image/upload/v1774526081/logoprincipal_w4w5lg.png" alt="La Del 10 — Cocina Argentina" style="width: 70%;">
-    <p class="hero-tagline">Cocina Argentina <span>·</span> Sabores Auténticos <span>·</span> Medellín</p>
-  </div>
+<div class="hero-content">
+  <img class="hero-logo" src="https://res.cloudinary.com/dwamsxsqw/image/upload/v1774526081/logoprincipal_w4w5lg.png" alt="La Del 10 — Cocina Argentina" style="width: 70%;">
+  <p class="hero-tagline">Cocina Argentina</p>
+  <p class="hero-tagline">Sabores Auténticos</p>
+  <p class="hero-tagline">Medellín</p>
+</div>
   <div class="hero-scroll">
   </div>
 </header>
@@ -730,7 +732,7 @@
           <p class="card-name">Choripán</p>
           <p class="card-desc">Chorizo criollo en pan crujiente con chimichurri casero. El clásico argentino de siempre.</p>
           <div class="card-price">
-            <span class="price-num">17.000</span>
+            <span class="price-num">18.000</span>
             <span class="price-label">COP</span>
           </div>
           <span class="card-badge">Tradicional</span>
@@ -743,11 +745,29 @@
           <p class="card-name">Hamburguesa</p>
           <p class="card-desc">Medallón de carne, queso cheddar, lechuga, tomate y aderezo especial de la casa.</p>
           <div class="card-price">
-            <span class="price-num">20.000</span>
+            <span class="price-num">18.000</span>
             <span class="price-label">COP</span>
           </div>
           <span class="card-badge">Favorita</span>
         </div>
+      </div>
+      <div class="sandwich-card">
+  <img class="card-img" src="https://res.cloudinary.com/dwamsxsqw/image/upload/v1774526357/empanadas_iyif27.jpg">
+  <div class="card-body">
+    <p class="card-name">Promoción Empanadas</p>
+    <p class="card-desc">Las mejores empanadas argentinas del barrio, ahora en combo. ¡Pedí y ahorrá!</p>
+    <div class="card-price">
+      <span class="price-num">40.000</span>
+      <span class="price-label">COP · ½ docena</span>
+    </div>
+    <div class="card-price">
+      <span class="price-num">80.000</span>
+      <span class="price-label">COP · Docena</span>
+    </div>
+    <span class="card-badge">¡Promo!</span>
+  </div>
+</div>
+
       </div>
 
     </div>
